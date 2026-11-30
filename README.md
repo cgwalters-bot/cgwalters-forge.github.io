@@ -4,7 +4,7 @@
 
 The organization site at <https://cgwalters-forge.github.io/>: a hand-written homepage describing how the first-party projects fit together, extending the organization README, and the weekly notes at `/blog/`. It is built with [Zola](https://www.getzola.org/) and deployed to GitHub Pages by `.github/workflows/site.yml`, which also builds and checks every pull request.
 
-The homepage is not a list of repositories; GitHub already shows those. Update it, `templates/index.html`, when the architecture changes. To preview locally, `zola serve`; before pushing, `zola build && zola check --skip-external-links`, as CI runs them, with the Zola version `site.yml` pins. The homepage is plain HTML with its own styles; the blog's templates (`templates/base.html` and the rest) copy its palette.
+The homepage is not a list of repositories; GitHub already shows those. Update it, `templates/index.html`, when the architecture changes. To preview locally, run `zola serve`. Before pushing, run `just check` with the Zola version `site.yml` pins to build the site and check internal links as CI does. The homepage is plain HTML with its own styles; the blog's templates (`templates/base.html` and the rest) copy its palette.
 
 ## Adding a post
 
